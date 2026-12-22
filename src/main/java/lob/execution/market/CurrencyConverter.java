@@ -15,6 +15,8 @@ import java.nio.charset.StandardCharsets;
  *   from,to,rate
  *   USD,CAD,1.40
  */
+import org.springframework.stereotype.Component;
+@Component
 public class CurrencyConverter {
 
     public enum Currency {

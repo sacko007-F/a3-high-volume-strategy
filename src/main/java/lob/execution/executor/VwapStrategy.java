@@ -12,8 +12,9 @@ import lob.execution.market.MarketData;
  * total historical volume, so slices are larger when the market is
  * typically more liquid.
  */
+import org.springframework.stereotype.Component;
+@Component
 public class VwapStrategy implements ExecutionStrategy {
-
     /**
      * {@inheritDoc}
      *

@@ -1,5 +1,6 @@
 package lob.execution.market;
 
+
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStream;
@@ -21,6 +22,12 @@ import java.util.Map;
  *   ticker,venue,timestamp,price,volume
  *   AAPL,NASDAQ,09:30:00,189.50,12000
  */
+import org.springframework.stereotype.Component;
+
+/**
+ * Holds the known MarketData history...
+ */
+@Component
 public class Market {
 
     private static final String DEFAULT_RESOURCE = "marketdata.csv";
